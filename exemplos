@@ -1,0 +1,30 @@
+—-CÓDIGO SEM ERROS—----------------------
+
+programa
+
+inteiro idade = 20
+real salario = 2500.50
+texto nome = "Rafael"
+
+se idade >= 18
+{
+    escreva(nome %% " maior")
+}
+
+fim
+fim-entrada
+
+
+—-CÓDIGO COM ERRO LÉXICO—----------------------
+programa
+
+inteiro @idade = 20
+
+fim
+
+
+—-CÓDIGO COM ERRO SINTÁTICO—-------------------
+
+se idade >= 18
+{
+    escreva("maior")
